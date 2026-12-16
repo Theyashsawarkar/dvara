@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।\nतत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥"
 shloka_meaning = "The face of truth is covered by a golden lid; open it, so that I may see."
 shloka_source = "Īśa Upaniṣad 15"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Every app, a few letters away."
+more = "dvara is the app launcher for Vyom: a dock of your most-used apps, the letters you typed highlighted, running apps to switch to, each app's own actions, and any command to run."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Your apps, in a dock"
+text = "The ones you open most come first."
+icon = "eye"
+
+[[ideas]]
+title = "Running apps say so"
+text = "Switch to what's already open instead of opening it twice."
+icon = "live"
+
+[[ideas]]
+title = "Actions and commands"
+text = "An app's own actions, and any command you type."
+icon = "bolt"
