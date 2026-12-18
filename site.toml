@@ -29,3 +29,33 @@ icon = "live"
 title = "Actions and commands"
 text = "An app's own actions, and any command you type."
 icon = "bolt"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh dvara /home/yash/.cache/vayu-tours/wt-pub/dvara); times in seconds
+[tour]
+len = 31
+label = "A 31 second tour of dvara: your apps, one key, a few letters find it, or run a command"
+
+[[tour.chapters]]
+t = 0
+name = "dvara"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Your apps, one key"
+keys = ["Super", "D"]
+
+[[tour.chapters]]
+t = 12.4
+name = "A few letters find it"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 18.0
+name = "Or run a command"
+keys = ["Shift", "↵"]
+
+[[tour.chapters]]
+t = 26.6
+name = "Install"
+keys = []
